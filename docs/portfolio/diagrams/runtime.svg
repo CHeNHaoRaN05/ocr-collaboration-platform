@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1056" viewBox="0 0 1560 1056" role="img" aria-labelledby="title desc">
+<title id="title">从文档上传到识别结算</title><desc id="desc">箭头指向被调用的组件。API 与独立识别进程通过数据库交接任务，共用同一份文件。</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="9" refX="9" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 4.5L0 9Z" fill="#526983"/></marker></defs>
+<rect x="0" y="0" width="1560" height="1056" rx="0" fill="white" stroke="none" stroke-width="1.6"/>
+<rect x="50" y="40" width="66" height="54" rx="11" fill="#1f57a9" stroke="none" stroke-width="1.6"/>
+<text x="83" y="77" font-family="Consolas,'Liberation Mono',monospace" font-size="29" font-weight="700" text-anchor="middle" fill="white">01</text>
+<text x="139" y="79" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="36" font-weight="700" text-anchor="start" fill="#172c45">从文档上传到识别结算</text>
+<text x="50" y="137" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#526983">箭头指向被调用的组件。API 与独立识别进程通过数据库交接任务，共用同一份文件。</text>
+<path d="M50 166H1510" stroke="#cddbe6" stroke-width="1.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="50" y="208" width="376" height="186" rx="14" fill="white" stroke="#cddbe6" stroke-width="1.6"/>
+<rect x="73" y="231" width="53" height="53" rx="12" fill="#eef5ff" stroke="none" stroke-width="1.6"/>
+<g transform="translate(81 239)">
+<path d="M3 5H34V32H3Z M3 13H34 M8 9H9 M14 9H15 M10 20H26 M10 26H21" stroke="#1f57a9" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="143" y="253" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#172c45">浏览器</text>
+<text x="143" y="279" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="17" font-weight="600" text-anchor="start" fill="#1f57a9">React  /  TypeScript</text>
+<path d="M73 303h330" stroke="#cddbe6" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="73" y="338" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#324861">上传文档、分配权限、提交识别</text>
+<text x="73" y="370" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#324861">查看进度、结果及配额流水</text>
+<rect x="592" y="208" width="376" height="186" rx="14" fill="white" stroke="#cddbe6" stroke-width="1.6"/>
+<rect x="615" y="231" width="53" height="53" rx="12" fill="#eef5ff" stroke="none" stroke-width="1.6"/>
+<g transform="translate(623 239)">
+<path d="M4 4H33V15H4Z M4 22H33V33H4Z M9 9H11 M9 27H11 M18 9H28 M18 27H28" stroke="#1f57a9" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="685" y="253" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#172c45">应用服务</text>
+<text x="685" y="279" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="17" font-weight="600" text-anchor="start" fill="#1f57a9">FastAPI  /  SQLAlchemy</text>
+<path d="M615 303h330" stroke="#cddbe6" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="615" y="338" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#324861">核对账号、角色、团队与文件授权</text>
+<text x="615" y="370" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#324861">校验容量、预留页数、创建任务</text>
+<rect x="1134" y="208" width="376" height="186" rx="14" fill="white" stroke="#cddbe6" stroke-width="1.6"/>
+<rect x="1157" y="231" width="53" height="53" rx="12" fill="#f4efff" stroke="none" stroke-width="1.6"/>
+<g transform="translate(1165 239)">
+<path d="M2 11L18 3L35 11L18 19Z M2 18L18 26L35 18 M2 25L18 33L35 25" stroke="#6745af" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="1227" y="253" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#172c45">请求限流</text>
+<text x="1227" y="279" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="17" font-weight="600" text-anchor="start" fill="#6745af">Redis</text>
+<path d="M1157 303h330" stroke="#cddbe6" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1157" y="338" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#324861">控制时间窗口内的请求次数</text>
+<text x="1157" y="370" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#324861">未启用 Redis 时使用本地计数</text>
+<rect x="50" y="536" width="376" height="186" rx="14" fill="white" stroke="#cddbe6" stroke-width="1.6"/>
+<rect x="73" y="559" width="53" height="53" rx="12" fill="#e9f8f4" stroke="none" stroke-width="1.6"/>
+<g transform="translate(81 567)">
+<path d="M7 7H30V30H7Z M13 13H24V24H13Z M13 3V7 M24 3V7 M13 30V34 M24 30V34" stroke="#087363" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M3 13H7 M3 24H7 M30 13H34 M30 24H34" stroke="#087363" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="143" y="581" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#172c45">识别进程</text>
+<text x="143" y="607" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="17" font-weight="600" text-anchor="start" fill="#087363">PaddleOCR  /  CPU</text>
+<path d="M73 631h330" stroke="#cddbe6" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="73" y="666" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#324861">领取任务并维持租约，逐页识别</text>
+<text x="73" y="698" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#324861">保存页结果、更新索引、结算</text>
+<rect x="592" y="536" width="376" height="186" rx="14" fill="white" stroke="#cddbe6" stroke-width="1.6"/>
+<rect x="615" y="559" width="53" height="53" rx="12" fill="#e9f8f4" stroke="none" stroke-width="1.6"/>
+<g transform="translate(623 567)">
+<path d="M4 9C4 1 33 1 33 9C33 17 4 17 4 9Z M4 9V28C4 36 33 36 33 28V9 M4 18C4 26 33 26 33 18" stroke="#087363" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="685" y="581" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#172c45">业务数据库</text>
+<text x="685" y="607" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="17" font-weight="600" text-anchor="start" fill="#087363">MySQL 8  /  SQLite</text>
+<path d="M615 631h330" stroke="#cddbe6" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="615" y="666" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#324861">保存用户、授权、任务队列和索引</text>
+<text x="615" y="698" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#324861">保存月度账户、配额流水与审计</text>
+<rect x="1134" y="536" width="376" height="186" rx="14" fill="white" stroke="#cddbe6" stroke-width="1.6"/>
+<rect x="1157" y="559" width="53" height="53" rx="12" fill="#fff4e3" stroke="none" stroke-width="1.6"/>
+<g transform="translate(1165 567)">
+<path d="M3 8H15L19 13H34V31H3Z M3 17H34" stroke="#945113" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="1227" y="581" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#172c45">文件存储</text>
+<text x="1227" y="607" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="17" font-weight="600" text-anchor="start" fill="#945113">Shared storage</text>
+<path d="M1157 631h330" stroke="#cddbe6" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1157" y="666" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#324861">上传原件与拆分、合并的文件</text>
+<text x="1157" y="698" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#324861">识别过程中生成的页面图像</text>
+<path d="M426 301H590" stroke="#526983" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="509" y="283" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#526983">HTTP 请求</text>
+<path d="M968 301H1132" stroke="#526983" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="1051" y="283" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#526983">检查频率</text>
+<path d="M780 394V534" stroke="#526983" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="656" y="449" width="248" height="35" rx="14" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="780" y="474" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#526983">读写业务数据</text>
+<path d="M968 353H1051V466H1322V534" stroke="#526983" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="1185" y="448" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#526983">存取原件</text>
+<path d="M426 629H590" stroke="#526983" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="509" y="611" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#526983">领取与回写</text>
+<path d="M238 722V782H1322V724" stroke="#526983" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="656" y="764" width="248" height="35" rx="14" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="780" y="789" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#526983">读取原件 · 写入页图</text>
+<rect x="50" y="840" width="1460" height="171" rx="16" fill="#f5f8fc" stroke="none" stroke-width="1.6"/>
+<path d="M780 865V987" stroke="#cddbe6" stroke-width="1.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="81" y="888" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#1f57a9">入队事务</text>
+<text x="81" y="933" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#324861">文件占用、页数预留、任务和页记录一起提交。</text>
+<text x="81" y="973" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#324861">任一额度不足时回滚，避免留下无任务的预留。</text>
+<text x="819" y="888" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#087363">终态事务</text>
+<text x="819" y="933" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#324861">按成功页数结算，释放其余预留，记录关闭标记。</text>
+<text x="819" y="973" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#324861">按任务编号检查关闭标记，防止重复扣减页数。</text>
+</svg>

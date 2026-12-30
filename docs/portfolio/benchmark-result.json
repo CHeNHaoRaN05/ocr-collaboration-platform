@@ -1,0 +1,1402 @@
+{
+  "source": {
+    "version": "v3.0.0",
+    "sha": "7725444f1fd102d9808ed68af96ebff374c1e487",
+    "dirty": true
+  },
+  "started_utc": "2026-12-30T10:02:40.511704+00:00",
+  "parameters": {
+    "workers": 8,
+    "rounds": 3
+  },
+  "python": "3.12.15",
+  "sqlite": "3.53.4",
+  "server": "uvicorn-loopback",
+  "rounds": [
+    {
+      "round": 1,
+      "phases": [
+        {
+          "name": "storage",
+          "requests": 8,
+          "counts": {
+            "201": 4,
+            "429": 4
+          },
+          "errors": {
+            "E_QUOTA_EXCEEDED": 4
+          },
+          "elapsed_ms": 488.08,
+          "ops_s": 16.391,
+          "accepted_ops_s": 8.195,
+          "p95_ms": 483.053,
+          "samples": [
+            {
+              "code": "201",
+              "ms": 399.857,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 468.376,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 436.583,
+              "retry_after": null
+            },
+            {
+              "code": "201",
+              "ms": 305.25,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 483.053,
+              "retry_after": null
+            },
+            {
+              "code": "201",
+              "ms": 431.164,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 446.862,
+              "retry_after": null
+            },
+            {
+              "code": "201",
+              "ms": 355.521,
+              "retry_after": null
+            }
+          ]
+        },
+        {
+          "name": "enqueue",
+          "requests": 8,
+          "counts": {
+            "429": 7,
+            "202": 1
+          },
+          "errors": {
+            "E_QUOTA_EXCEEDED": 7
+          },
+          "elapsed_ms": 780.558,
+          "ops_s": 10.249,
+          "accepted_ops_s": 1.281,
+          "p95_ms": 777.357,
+          "samples": [
+            {
+              "code": "429",
+              "ms": 396.535,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 362.995,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 468.913,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 777.357,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 531.224,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 650.888,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 427.512,
+              "retry_after": null
+            },
+            {
+              "code": "202",
+              "ms": 342.232,
+              "retry_after": null
+            }
+          ]
+        },
+        {
+          "name": "claim",
+          "requests": 8,
+          "counts": {
+            "claimed": 1,
+            "idle": 7
+          },
+          "errors": {},
+          "elapsed_ms": 487.365,
+          "ops_s": 16.415,
+          "accepted_ops_s": 2.052,
+          "p95_ms": 480.981,
+          "samples": [
+            {
+              "code": "claimed",
+              "ms": 134.757,
+              "retry_after": null
+            },
+            {
+              "code": "idle",
+              "ms": 246.15,
+              "retry_after": null
+            },
+            {
+              "code": "idle",
+              "ms": 197.552,
+              "retry_after": null
+            },
+            {
+              "code": "idle",
+              "ms": 480.981,
+              "retry_after": null
+            },
+            {
+              "code": "idle",
+              "ms": 314.247,
+              "retry_after": null
+            },
+            {
+              "code": "idle",
+              "ms": 353.202,
+              "retry_after": null
+            },
+            {
+              "code": "idle",
+              "ms": 401.565,
+              "retry_after": null
+            },
+            {
+              "code": "idle",
+              "ms": 279.428,
+              "retry_after": null
+            }
+          ]
+        },
+        {
+          "name": "cancel",
+          "requests": 8,
+          "counts": {
+            "409": 7,
+            "200": 1
+          },
+          "errors": {
+            "missing": 7
+          },
+          "elapsed_ms": 496.496,
+          "ops_s": 16.113,
+          "accepted_ops_s": 2.014,
+          "p95_ms": 491.404,
+          "samples": [
+            {
+              "code": "409",
+              "ms": 491.404,
+              "retry_after": null
+            },
+            {
+              "code": "409",
+              "ms": 417.625,
+              "retry_after": null
+            },
+            {
+              "code": "409",
+              "ms": 432.623,
+              "retry_after": null
+            },
+            {
+              "code": "409",
+              "ms": 385.662,
+              "retry_after": null
+            },
+            {
+              "code": "409",
+              "ms": 461.315,
+              "retry_after": null
+            },
+            {
+              "code": "409",
+              "ms": 399.414,
+              "retry_after": null
+            },
+            {
+              "code": "200",
+              "ms": 380.693,
+              "retry_after": null
+            },
+            {
+              "code": "409",
+              "ms": 433.288,
+              "retry_after": null
+            }
+          ]
+        },
+        {
+          "name": "settle",
+          "requests": 8,
+          "counts": {
+            "200": 8
+          },
+          "errors": {},
+          "elapsed_ms": 773.537,
+          "ops_s": 10.342,
+          "accepted_ops_s": 10.342,
+          "p95_ms": 772.619,
+          "samples": [
+            {
+              "code": "200",
+              "ms": 772.619,
+              "retry_after": null
+            },
+            {
+              "code": "200",
+              "ms": 566.656,
+              "retry_after": null
+            },
+            {
+              "code": "200",
+              "ms": 310.022,
+              "retry_after": null
+            },
+            {
+              "code": "200",
+              "ms": 494.267,
+              "retry_after": null
+            },
+            {
+              "code": "200",
+              "ms": 627.61,
+              "retry_after": null
+            },
+            {
+              "code": "200",
+              "ms": 376.841,
+              "retry_after": null
+            },
+            {
+              "code": "200",
+              "ms": 437.536,
+              "retry_after": null
+            },
+            {
+              "code": "200",
+              "ms": 237.244,
+              "retry_after": null
+            }
+          ]
+        },
+        {
+          "name": "team_enqueue",
+          "requests": 8,
+          "counts": {
+            "202": 4,
+            "429": 4
+          },
+          "errors": {
+            "E_QUOTA_EXCEEDED": 4
+          },
+          "elapsed_ms": 935.726,
+          "ops_s": 8.55,
+          "accepted_ops_s": 4.275,
+          "p95_ms": 930.348,
+          "samples": [
+            {
+              "code": "202",
+              "ms": 385.301,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 543.562,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 698.438,
+              "retry_after": null
+            },
+            {
+              "code": "202",
+              "ms": 495.259,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 783.161,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 930.348,
+              "retry_after": null
+            },
+            {
+              "code": "202",
+              "ms": 635.433,
+              "retry_after": null
+            },
+            {
+              "code": "202",
+              "ms": 280.175,
+              "retry_after": null
+            }
+          ]
+        },
+        {
+          "name": "queue_capacity",
+          "requests": 8,
+          "counts": {
+            "202": 4,
+            "429": 4
+          },
+          "errors": {
+            "missing": 4
+          },
+          "elapsed_ms": 801.204,
+          "ops_s": 9.985,
+          "accepted_ops_s": 4.992,
+          "p95_ms": 794.56,
+          "samples": [
+            {
+              "code": "202",
+              "ms": 355.885,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 586.029,
+              "retry_after": "5"
+            },
+            {
+              "code": "429",
+              "ms": 695.335,
+              "retry_after": "5"
+            },
+            {
+              "code": "429",
+              "ms": 636.591,
+              "retry_after": "5"
+            },
+            {
+              "code": "202",
+              "ms": 536.448,
+              "retry_after": null
+            },
+            {
+              "code": "202",
+              "ms": 423.159,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 794.56,
+              "retry_after": "5"
+            },
+            {
+              "code": "202",
+              "ms": 499.63,
+              "retry_after": null
+            }
+          ]
+        }
+      ],
+      "checks": {
+        "storage": {
+          "limit_bytes": 1428,
+          "retained": 4,
+          "file_bytes": 357
+        },
+        "individual": {
+          "pages_reserved_at_peak": 2,
+          "pages_used": 1,
+          "pages_released": 1,
+          "reserved_final": 0,
+          "close_markers": 1,
+          "late_write_rejected": true
+        },
+        "teams": {
+          "per_team_limit": 2,
+          "accepted": [
+            2,
+            2
+          ],
+          "reserved_final": 0,
+          "used_final": 0
+        },
+        "queue": {
+          "capacity": 4,
+          "rejected_full": 4,
+          "pending_final": 0
+        },
+        "reconcile": {
+          "scanned": 4,
+          "created": 0,
+          "open": 0,
+          "ocr_available": 1
+        }
+      },
+      "passed": true
+    },
+    {
+      "round": 2,
+      "phases": [
+        {
+          "name": "storage",
+          "requests": 8,
+          "counts": {
+            "429": 4,
+            "201": 4
+          },
+          "errors": {
+            "E_QUOTA_EXCEEDED": 4
+          },
+          "elapsed_ms": 661.963,
+          "ops_s": 12.085,
+          "accepted_ops_s": 6.043,
+          "p95_ms": 661.963,
+          "samples": [
+            {
+              "code": "429",
+              "ms": 599.162,
+              "retry_after": null
+            },
+            {
+              "code": "201",
+              "ms": 501.127,
+              "retry_after": null
+            },
+            {
+              "code": "201",
+              "ms": 378.06,
+              "retry_after": null
+            },
+            {
+              "code": "201",
+              "ms": 553.487,
+              "retry_after": null
+            },
+            {
+              "code": "201",
+              "ms": 450.366,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 581.606,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 564.138,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 661.963,
+              "retry_after": null
+            }
+          ]
+        },
+        {
+          "name": "enqueue",
+          "requests": 8,
+          "counts": {
+            "429": 7,
+            "202": 1
+          },
+          "errors": {
+            "E_QUOTA_EXCEEDED": 7
+          },
+          "elapsed_ms": 641.699,
+          "ops_s": 12.467,
+          "accepted_ops_s": 1.558,
+          "p95_ms": 636.127,
+          "samples": [
+            {
+              "code": "429",
+              "ms": 311.955,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 532.513,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 359.143,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 636.127,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 286.037,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 451.79,
+              "retry_after": null
+            },
+            {
+              "code": "202",
+              "ms": 244.924,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 392.981,
+              "retry_after": null
+            }
+          ]
+        },
+        {
+          "name": "claim",
+          "requests": 8,
+          "counts": {
+            "idle": 7,
+            "claimed": 1
+          },
+          "errors": {},
+          "elapsed_ms": 530.662,
+          "ops_s": 15.076,
+          "accepted_ops_s": 1.884,
+          "p95_ms": 525.0,
+          "samples": [
+            {
+              "code": "idle",
+              "ms": 479.901,
+              "retry_after": null
+            },
+            {
+              "code": "idle",
+              "ms": 525.0,
+              "retry_after": null
+            },
+            {
+              "code": "claimed",
+              "ms": 166.524,
+              "retry_after": null
+            },
+            {
+              "code": "idle",
+              "ms": 444.428,
+              "retry_after": null
+            },
+            {
+              "code": "idle",
+              "ms": 199.97,
+              "retry_after": null
+            },
+            {
+              "code": "idle",
+              "ms": 396.907,
+              "retry_after": null
+            },
+            {
+              "code": "idle",
+              "ms": 274.474,
+              "retry_after": null
+            },
+            {
+              "code": "idle",
+              "ms": 308.555,
+              "retry_after": null
+            }
+          ]
+        },
+        {
+          "name": "cancel",
+          "requests": 8,
+          "counts": {
+            "409": 7,
+            "200": 1
+          },
+          "errors": {
+            "missing": 7
+          },
+          "elapsed_ms": 433.726,
+          "ops_s": 18.445,
+          "accepted_ops_s": 2.306,
+          "p95_ms": 432.236,
+          "samples": [
+            {
+              "code": "409",
+              "ms": 395.571,
+              "retry_after": null
+            },
+            {
+              "code": "409",
+              "ms": 385.907,
+              "retry_after": null
+            },
+            {
+              "code": "409",
+              "ms": 390.348,
+              "retry_after": null
+            },
+            {
+              "code": "409",
+              "ms": 432.236,
+              "retry_after": null
+            },
+            {
+              "code": "200",
+              "ms": 394.348,
+              "retry_after": null
+            },
+            {
+              "code": "409",
+              "ms": 415.712,
+              "retry_after": null
+            },
+            {
+              "code": "409",
+              "ms": 379.763,
+              "retry_after": null
+            },
+            {
+              "code": "409",
+              "ms": 414.716,
+              "retry_after": null
+            }
+          ]
+        },
+        {
+          "name": "settle",
+          "requests": 8,
+          "counts": {
+            "200": 8
+          },
+          "errors": {},
+          "elapsed_ms": 908.219,
+          "ops_s": 8.808,
+          "accepted_ops_s": 8.808,
+          "p95_ms": 907.497,
+          "samples": [
+            {
+              "code": "200",
+              "ms": 206.249,
+              "retry_after": null
+            },
+            {
+              "code": "200",
+              "ms": 675.023,
+              "retry_after": null
+            },
+            {
+              "code": "200",
+              "ms": 907.497,
+              "retry_after": null
+            },
+            {
+              "code": "200",
+              "ms": 440.705,
+              "retry_after": null
+            },
+            {
+              "code": "200",
+              "ms": 766.975,
+              "retry_after": null
+            },
+            {
+              "code": "200",
+              "ms": 621.791,
+              "retry_after": null
+            },
+            {
+              "code": "200",
+              "ms": 555.993,
+              "retry_after": null
+            },
+            {
+              "code": "200",
+              "ms": 496.604,
+              "retry_after": null
+            }
+          ]
+        },
+        {
+          "name": "team_enqueue",
+          "requests": 8,
+          "counts": {
+            "202": 4,
+            "429": 4
+          },
+          "errors": {
+            "E_QUOTA_EXCEEDED": 4
+          },
+          "elapsed_ms": 1140.182,
+          "ops_s": 7.016,
+          "accepted_ops_s": 3.508,
+          "p95_ms": 1138.683,
+          "samples": [
+            {
+              "code": "202",
+              "ms": 579.009,
+              "retry_after": null
+            },
+            {
+              "code": "202",
+              "ms": 370.414,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 937.496,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 631.694,
+              "retry_after": null
+            },
+            {
+              "code": "202",
+              "ms": 437.381,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 1138.683,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 869.083,
+              "retry_after": null
+            },
+            {
+              "code": "202",
+              "ms": 277.626,
+              "retry_after": null
+            }
+          ]
+        },
+        {
+          "name": "queue_capacity",
+          "requests": 8,
+          "counts": {
+            "429": 4,
+            "202": 4
+          },
+          "errors": {
+            "missing": 4
+          },
+          "elapsed_ms": 567.691,
+          "ops_s": 14.092,
+          "accepted_ops_s": 7.046,
+          "p95_ms": 565.094,
+          "samples": [
+            {
+              "code": "429",
+              "ms": 528.992,
+              "retry_after": "5"
+            },
+            {
+              "code": "202",
+              "ms": 425.794,
+              "retry_after": null
+            },
+            {
+              "code": "202",
+              "ms": 210.022,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 497.32,
+              "retry_after": "5"
+            },
+            {
+              "code": "429",
+              "ms": 565.094,
+              "retry_after": "5"
+            },
+            {
+              "code": "202",
+              "ms": 368.982,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 462.138,
+              "retry_after": "5"
+            },
+            {
+              "code": "202",
+              "ms": 302.01,
+              "retry_after": null
+            }
+          ]
+        }
+      ],
+      "checks": {
+        "storage": {
+          "limit_bytes": 1428,
+          "retained": 4,
+          "file_bytes": 357
+        },
+        "individual": {
+          "pages_reserved_at_peak": 2,
+          "pages_used": 1,
+          "pages_released": 1,
+          "reserved_final": 0,
+          "close_markers": 1,
+          "late_write_rejected": true
+        },
+        "teams": {
+          "per_team_limit": 2,
+          "accepted": [
+            2,
+            2
+          ],
+          "reserved_final": 0,
+          "used_final": 0
+        },
+        "queue": {
+          "capacity": 4,
+          "rejected_full": 4,
+          "pending_final": 0
+        },
+        "reconcile": {
+          "scanned": 4,
+          "created": 0,
+          "open": 0,
+          "ocr_available": 1
+        }
+      },
+      "passed": true
+    },
+    {
+      "round": 3,
+      "phases": [
+        {
+          "name": "storage",
+          "requests": 8,
+          "counts": {
+            "201": 4,
+            "429": 4
+          },
+          "errors": {
+            "E_QUOTA_EXCEEDED": 4
+          },
+          "elapsed_ms": 1108.284,
+          "ops_s": 7.218,
+          "accepted_ops_s": 3.609,
+          "p95_ms": 1105.544,
+          "samples": [
+            {
+              "code": "201",
+              "ms": 1054.014,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 1085.813,
+              "retry_after": null
+            },
+            {
+              "code": "201",
+              "ms": 993.026,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 1105.544,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 1054.209,
+              "retry_after": null
+            },
+            {
+              "code": "201",
+              "ms": 958.414,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 1092.315,
+              "retry_after": null
+            },
+            {
+              "code": "201",
+              "ms": 904.446,
+              "retry_after": null
+            }
+          ]
+        },
+        {
+          "name": "enqueue",
+          "requests": 8,
+          "counts": {
+            "429": 7,
+            "202": 1
+          },
+          "errors": {
+            "E_QUOTA_EXCEEDED": 7
+          },
+          "elapsed_ms": 724.689,
+          "ops_s": 11.039,
+          "accepted_ops_s": 1.38,
+          "p95_ms": 721.802,
+          "samples": [
+            {
+              "code": "429",
+              "ms": 552.53,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 431.26,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 612.179,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 721.802,
+              "retry_after": null
+            },
+            {
+              "code": "202",
+              "ms": 286.569,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 329.04,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 462.841,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 373.043,
+              "retry_after": null
+            }
+          ]
+        },
+        {
+          "name": "claim",
+          "requests": 8,
+          "counts": {
+            "idle": 7,
+            "claimed": 1
+          },
+          "errors": {},
+          "elapsed_ms": 493.036,
+          "ops_s": 16.226,
+          "accepted_ops_s": 2.028,
+          "p95_ms": 487.314,
+          "samples": [
+            {
+              "code": "idle",
+              "ms": 283.828,
+              "retry_after": null
+            },
+            {
+              "code": "claimed",
+              "ms": 63.123,
+              "retry_after": null
+            },
+            {
+              "code": "idle",
+              "ms": 120.555,
+              "retry_after": null
+            },
+            {
+              "code": "idle",
+              "ms": 228.31,
+              "retry_after": null
+            },
+            {
+              "code": "idle",
+              "ms": 193.941,
+              "retry_after": null
+            },
+            {
+              "code": "idle",
+              "ms": 392.536,
+              "retry_after": null
+            },
+            {
+              "code": "idle",
+              "ms": 487.314,
+              "retry_after": null
+            },
+            {
+              "code": "idle",
+              "ms": 157.944,
+              "retry_after": null
+            }
+          ]
+        },
+        {
+          "name": "cancel",
+          "requests": 8,
+          "counts": {
+            "409": 7,
+            "200": 1
+          },
+          "errors": {
+            "missing": 7
+          },
+          "elapsed_ms": 492.118,
+          "ops_s": 16.256,
+          "accepted_ops_s": 2.032,
+          "p95_ms": 490.54,
+          "samples": [
+            {
+              "code": "409",
+              "ms": 379.756,
+              "retry_after": null
+            },
+            {
+              "code": "409",
+              "ms": 490.54,
+              "retry_after": null
+            },
+            {
+              "code": "409",
+              "ms": 382.762,
+              "retry_after": null
+            },
+            {
+              "code": "409",
+              "ms": 407.08,
+              "retry_after": null
+            },
+            {
+              "code": "409",
+              "ms": 413.379,
+              "retry_after": null
+            },
+            {
+              "code": "409",
+              "ms": 323.358,
+              "retry_after": null
+            },
+            {
+              "code": "409",
+              "ms": 387.459,
+              "retry_after": null
+            },
+            {
+              "code": "200",
+              "ms": 329.382,
+              "retry_after": null
+            }
+          ]
+        },
+        {
+          "name": "settle",
+          "requests": 8,
+          "counts": {
+            "200": 8
+          },
+          "errors": {},
+          "elapsed_ms": 855.514,
+          "ops_s": 9.351,
+          "accepted_ops_s": 9.351,
+          "p95_ms": 854.516,
+          "samples": [
+            {
+              "code": "200",
+              "ms": 482.195,
+              "retry_after": null
+            },
+            {
+              "code": "200",
+              "ms": 854.516,
+              "retry_after": null
+            },
+            {
+              "code": "200",
+              "ms": 219.125,
+              "retry_after": null
+            },
+            {
+              "code": "200",
+              "ms": 606.869,
+              "retry_after": null
+            },
+            {
+              "code": "200",
+              "ms": 420.964,
+              "retry_after": null
+            },
+            {
+              "code": "200",
+              "ms": 763.227,
+              "retry_after": null
+            },
+            {
+              "code": "200",
+              "ms": 349.531,
+              "retry_after": null
+            },
+            {
+              "code": "200",
+              "ms": 293.201,
+              "retry_after": null
+            }
+          ]
+        },
+        {
+          "name": "team_enqueue",
+          "requests": 8,
+          "counts": {
+            "429": 4,
+            "202": 4
+          },
+          "errors": {
+            "E_QUOTA_EXCEEDED": 4
+          },
+          "elapsed_ms": 787.936,
+          "ops_s": 10.153,
+          "accepted_ops_s": 5.077,
+          "p95_ms": 786.132,
+          "samples": [
+            {
+              "code": "429",
+              "ms": 707.245,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 786.132,
+              "retry_after": null
+            },
+            {
+              "code": "202",
+              "ms": 274.614,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 584.68,
+              "retry_after": null
+            },
+            {
+              "code": "202",
+              "ms": 383.841,
+              "retry_after": null
+            },
+            {
+              "code": "202",
+              "ms": 472.146,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 648.613,
+              "retry_after": null
+            },
+            {
+              "code": "202",
+              "ms": 545.407,
+              "retry_after": null
+            }
+          ]
+        },
+        {
+          "name": "queue_capacity",
+          "requests": 8,
+          "counts": {
+            "429": 4,
+            "202": 4
+          },
+          "errors": {
+            "missing": 4
+          },
+          "elapsed_ms": 559.033,
+          "ops_s": 14.31,
+          "accepted_ops_s": 7.155,
+          "p95_ms": 554.427,
+          "samples": [
+            {
+              "code": "429",
+              "ms": 447.73,
+              "retry_after": "5"
+            },
+            {
+              "code": "429",
+              "ms": 515.059,
+              "retry_after": "5"
+            },
+            {
+              "code": "202",
+              "ms": 309.041,
+              "retry_after": null
+            },
+            {
+              "code": "202",
+              "ms": 415.409,
+              "retry_after": null
+            },
+            {
+              "code": "429",
+              "ms": 480.571,
+              "retry_after": "5"
+            },
+            {
+              "code": "429",
+              "ms": 554.427,
+              "retry_after": "5"
+            },
+            {
+              "code": "202",
+              "ms": 361.41,
+              "retry_after": null
+            },
+            {
+              "code": "202",
+              "ms": 216.497,
+              "retry_after": null
+            }
+          ]
+        }
+      ],
+      "checks": {
+        "storage": {
+          "limit_bytes": 1428,
+          "retained": 4,
+          "file_bytes": 357
+        },
+        "individual": {
+          "pages_reserved_at_peak": 2,
+          "pages_used": 1,
+          "pages_released": 1,
+          "reserved_final": 0,
+          "close_markers": 1,
+          "late_write_rejected": true
+        },
+        "teams": {
+          "per_team_limit": 2,
+          "accepted": [
+            2,
+            2
+          ],
+          "reserved_final": 0,
+          "used_final": 0
+        },
+        "queue": {
+          "capacity": 4,
+          "rejected_full": 4,
+          "pending_final": 0
+        },
+        "reconcile": {
+          "scanned": 4,
+          "created": 0,
+          "open": 0,
+          "ocr_available": 1
+        }
+      },
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "summary": {
+    "storage": {
+      "requests": 24,
+      "counts": {
+        "201": 12,
+        "429": 12
+      },
+      "elapsed_ms": 2258.327,
+      "ops_s": 10.627,
+      "accepted_ops_s": 5.314,
+      "p95_ms": 1092.315
+    },
+    "enqueue": {
+      "requests": 24,
+      "counts": {
+        "429": 21,
+        "202": 3
+      },
+      "elapsed_ms": 2146.946,
+      "ops_s": 11.179,
+      "accepted_ops_s": 1.397,
+      "p95_ms": 721.802
+    },
+    "claim": {
+      "requests": 24,
+      "counts": {
+        "claimed": 3,
+        "idle": 21
+      },
+      "elapsed_ms": 1511.063,
+      "ops_s": 15.883,
+      "accepted_ops_s": 1.985,
+      "p95_ms": 487.314
+    },
+    "cancel": {
+      "requests": 24,
+      "counts": {
+        "409": 21,
+        "200": 3
+      },
+      "elapsed_ms": 1422.34,
+      "ops_s": 16.874,
+      "accepted_ops_s": 2.109,
+      "p95_ms": 490.54
+    },
+    "settle": {
+      "requests": 24,
+      "counts": {
+        "200": 24
+      },
+      "elapsed_ms": 2537.27,
+      "ops_s": 9.459,
+      "accepted_ops_s": 9.459,
+      "p95_ms": 854.516
+    },
+    "team_enqueue": {
+      "requests": 24,
+      "counts": {
+        "202": 12,
+        "429": 12
+      },
+      "elapsed_ms": 2863.844,
+      "ops_s": 8.38,
+      "accepted_ops_s": 4.19,
+      "p95_ms": 937.496
+    },
+    "queue_capacity": {
+      "requests": 24,
+      "counts": {
+        "202": 12,
+        "429": 12
+      },
+      "elapsed_ms": 1927.928,
+      "ops_s": 12.449,
+      "accepted_ops_s": 6.224,
+      "p95_ms": 695.335
+    }
+  },
+  "finished_utc": "2026-12-30T10:04:00.560907+00:00"
+}

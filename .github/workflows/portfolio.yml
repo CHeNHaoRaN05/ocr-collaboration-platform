@@ -1,0 +1,161 @@
+name: Portfolio
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      paddle_smoke:
+        description: "Build the CPU stack, download official weights and recognize a synthetic page"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: portfolio-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  full-compose:
+    if: github.event_name == 'workflow_dispatch' && inputs.paddle_smoke
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Start an isolated CPU deployment
+        run: docker compose up -d --build --wait --wait-timeout 900
+      - name: Exercise login, upload, OCR and results through nginx
+        run: docker compose run --rm --no-deps -T init smoke
+      - name: Inspect startup failures without dumping credentials
+        if: failure()
+        run: |
+          docker compose ps -a
+          docker compose logs --tail 80 api worker init models web
+
+  deployment:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check the standalone deployment without pulling images
+        run: |
+          docker compose config -q
+          python -m unittest discover -s deploy/tests -v
+
+  backend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: pdf_system
+    services:
+      mysql:
+        image: mysql:8.0
+        env:
+          MYSQL_ROOT_HOST: "%"
+          MYSQL_ROOT_PASSWORD: ci-${{ github.run_id }}-${{ github.run_attempt }}
+        ports:
+          - "127.0.0.1:3306:3306"
+        options: >-
+          --health-cmd="mysqladmin ping -h 127.0.0.1 --silent"
+          --health-interval=5s --health-timeout=5s --health-retries=24
+      redis:
+        image: redis:7-alpine
+        ports:
+          - "127.0.0.1:6379:6379"
+        options: >-
+          --health-cmd="redis-cli ping | grep -q PONG"
+          --health-interval=5s --health-timeout=3s --health-retries=12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: |
+            pdf_system/requirements.txt
+            pdf_ocr_module/ocr_service/requirements.txt
+      - name: Install API and OCR test dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends fonts-noto-cjk
+          python -m pip install -r requirements.txt -r ../pdf_ocr_module/ocr_service/requirements.txt
+      - name: Verify OpenAPI against the mounted routes
+        run: python -m backend.scripts.export_contract --check
+      - name: Check MySQL 8 and the configured Redis connection
+        env:
+          PDF_REDIS_URL: redis://127.0.0.1:6379/1
+        run: |
+          python - <<'PY'
+          import os
+          from redis import Redis
+          from sqlalchemy import URL, create_engine, text
+          from backend.core.config import Settings
+
+          url = URL.create(
+              "mysql+pymysql", username="root", host="127.0.0.1", port=3306,
+              password=f"ci-{os.environ['GITHUB_RUN_ID']}-{os.environ['GITHUB_RUN_ATTEMPT']}",
+              database="mysql", query={"charset": "utf8mb4"},
+          )
+          with create_engine(url).connect() as conn:
+              assert conn.scalar(text("SELECT VERSION()")).startswith("8.")
+          with open(os.environ["GITHUB_ENV"], "a", encoding="utf-8") as env:
+              print("MYSQL_TEST_URL=" + url.render_as_string(hide_password=False), file=env)
+
+          settings = Settings(_env_file=None)
+          assert settings.redis_url == os.environ["PDF_REDIS_URL"]
+          with Redis.from_url(settings.redis_url, socket_timeout=3) as redis:
+              assert redis.ping()
+              assert redis.set("portfolio:check", "ready", ex=60)
+              assert redis.getdel("portfolio:check") == b"ready"
+          PY
+      - name: Run host and OCR regressions including isolated MySQL databases
+        env:
+          PYTHONPATH: ../pdf_ocr_module
+          OCR_TEST_FONT: /usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc
+          PDF_TEST_REDIS_URL: redis://127.0.0.1:6379/2
+        run: python -m pytest -q -rs backend/tests ../pdf_ocr_module/ocr_service/tests -m "not real_ocr"
+
+  frontend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: pdf_system/frontend
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: pdf_system/frontend/package-lock.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pdf_system/requirements.txt
+      - name: Run unit tests and build the production web app
+        run: |
+          npm ci
+          npm test
+          npm run build
+      - name: Run browser contracts and real FastAPI workflows
+        env:
+          PLAYWRIGHT_CHANNEL: chrome
+        run: |
+          python -m pip install -r ../requirements.txt
+          npm run test:e2e
+          npm run test:live

@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1142" viewBox="0 0 1560 1142" role="img" aria-labelledby="title desc">
+<title id="title">账号、角色与文件授权</title><desc id="desc">自定义角色限定允许的操作。对具体文件，再检查所有权、团队角色和有效的个人授权。</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="9" refX="9" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 4.5L0 9Z" fill="#526983"/></marker></defs>
+<rect x="0" y="0" width="1560" height="1142" rx="0" fill="white" stroke="none" stroke-width="1.6"/>
+<rect x="50" y="40" width="66" height="54" rx="11" fill="#1f57a9" stroke="none" stroke-width="1.6"/>
+<text x="83" y="77" font-family="Consolas,'Liberation Mono',monospace" font-size="29" font-weight="700" text-anchor="middle" fill="white">02</text>
+<text x="139" y="79" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="36" font-weight="700" text-anchor="start" fill="#172c45">账号、角色与文件授权</text>
+<text x="50" y="137" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#526983">自定义角色限定允许的操作。对具体文件，再检查所有权、团队角色和有效的个人授权。</text>
+<path d="M50 166H1510" stroke="#cddbe6" stroke-width="1.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="50" y="211" width="376" height="200" rx="14" fill="white" stroke="#cddbe6" stroke-width="1.6"/>
+<rect x="51" y="212" width="374" height="74" rx="13" fill="#eef5ff" stroke="none" stroke-width="1.6"/>
+<rect x="51" y="268" width="374" height="18" rx="0" fill="#eef5ff" stroke="none" stroke-width="1.6"/>
+<text x="72" y="244" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#1f57a9">自定义角色</text>
+<text x="72" y="271" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="600" text-anchor="start" fill="#1f57a9">rbac_roles</text>
+<rect x="72" y="300" width="40" height="25" rx="5" fill="#edf1f6" stroke="none" stroke-width="1.6"/>
+<text x="92" y="318" font-family="Consolas,'Liberation Mono',monospace" font-size="16" font-weight="700" text-anchor="middle" fill="#172c45">PK</text>
+<text x="124" y="319" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="600" text-anchor="start" fill="#172c45">id</text>
+<text x="72" y="356" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="400" text-anchor="start" fill="#324861">name, permissions</text>
+<rect x="592" y="211" width="376" height="200" rx="14" fill="white" stroke="#cddbe6" stroke-width="1.6"/>
+<rect x="593" y="212" width="374" height="74" rx="13" fill="#eef5ff" stroke="none" stroke-width="1.6"/>
+<rect x="593" y="268" width="374" height="18" rx="0" fill="#eef5ff" stroke="none" stroke-width="1.6"/>
+<text x="614" y="244" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#1f57a9">用户角色绑定</text>
+<text x="614" y="271" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="600" text-anchor="start" fill="#1f57a9">rbac_user_roles</text>
+<rect x="614" y="300" width="40" height="25" rx="5" fill="#edf1f6" stroke="none" stroke-width="1.6"/>
+<text x="634" y="318" font-family="Consolas,'Liberation Mono',monospace" font-size="16" font-weight="700" text-anchor="middle" fill="#172c45">PK</text>
+<text x="666" y="319" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="600" text-anchor="start" fill="#172c45">user_id, role_id</text>
+<rect x="1134" y="211" width="376" height="200" rx="14" fill="white" stroke="#cddbe6" stroke-width="1.6"/>
+<rect x="1135" y="212" width="374" height="74" rx="13" fill="#eef5ff" stroke="none" stroke-width="1.6"/>
+<rect x="1135" y="268" width="374" height="18" rx="0" fill="#eef5ff" stroke="none" stroke-width="1.6"/>
+<text x="1156" y="244" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#1f57a9">账号</text>
+<text x="1156" y="271" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="600" text-anchor="start" fill="#1f57a9">users</text>
+<rect x="1156" y="300" width="40" height="25" rx="5" fill="#edf1f6" stroke="none" stroke-width="1.6"/>
+<text x="1176" y="318" font-family="Consolas,'Liberation Mono',monospace" font-size="16" font-weight="700" text-anchor="middle" fill="#172c45">PK</text>
+<text x="1208" y="319" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="600" text-anchor="start" fill="#172c45">id</text>
+<text x="1156" y="356" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="400" text-anchor="start" fill="#324861">role, disabled, token_version</text>
+<rect x="50" y="515" width="376" height="200" rx="14" fill="white" stroke="#cddbe6" stroke-width="1.6"/>
+<rect x="51" y="516" width="374" height="74" rx="13" fill="#e9f8f4" stroke="none" stroke-width="1.6"/>
+<rect x="51" y="572" width="374" height="18" rx="0" fill="#e9f8f4" stroke="none" stroke-width="1.6"/>
+<text x="72" y="548" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#087363">团队</text>
+<text x="72" y="575" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="600" text-anchor="start" fill="#087363">teams</text>
+<rect x="72" y="604" width="40" height="25" rx="5" fill="#edf1f6" stroke="none" stroke-width="1.6"/>
+<text x="92" y="622" font-family="Consolas,'Liberation Mono',monospace" font-size="16" font-weight="700" text-anchor="middle" fill="#172c45">PK</text>
+<text x="124" y="623" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="600" text-anchor="start" fill="#172c45">id</text>
+<text x="72" y="660" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="400" text-anchor="start" fill="#324861">name, owner_id</text>
+<rect x="592" y="515" width="376" height="200" rx="14" fill="white" stroke="#cddbe6" stroke-width="1.6"/>
+<rect x="593" y="516" width="374" height="74" rx="13" fill="#e9f8f4" stroke="none" stroke-width="1.6"/>
+<rect x="593" y="572" width="374" height="18" rx="0" fill="#e9f8f4" stroke="none" stroke-width="1.6"/>
+<text x="614" y="548" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#087363">团队成员</text>
+<text x="614" y="575" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="600" text-anchor="start" fill="#087363">team_members</text>
+<rect x="614" y="604" width="40" height="25" rx="5" fill="#edf1f6" stroke="none" stroke-width="1.6"/>
+<text x="634" y="622" font-family="Consolas,'Liberation Mono',monospace" font-size="16" font-weight="700" text-anchor="middle" fill="#172c45">PK</text>
+<text x="666" y="623" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="600" text-anchor="start" fill="#172c45">team_id, user_id</text>
+<text x="614" y="660" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="400" text-anchor="start" fill="#324861">role</text>
+<rect x="1134" y="515" width="376" height="200" rx="14" fill="white" stroke="#cddbe6" stroke-width="1.6"/>
+<rect x="1135" y="516" width="374" height="74" rx="13" fill="#f4efff" stroke="none" stroke-width="1.6"/>
+<rect x="1135" y="572" width="374" height="18" rx="0" fill="#f4efff" stroke="none" stroke-width="1.6"/>
+<text x="1156" y="548" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#6745af">文件授权</text>
+<text x="1156" y="575" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="600" text-anchor="start" fill="#6745af">file_grants</text>
+<rect x="1156" y="604" width="40" height="25" rx="5" fill="#edf1f6" stroke="none" stroke-width="1.6"/>
+<text x="1176" y="622" font-family="Consolas,'Liberation Mono',monospace" font-size="16" font-weight="700" text-anchor="middle" fill="#172c45">PK</text>
+<text x="1208" y="623" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="600" text-anchor="start" fill="#172c45">id</text>
+<text x="1156" y="660" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="400" text-anchor="start" fill="#324861">file_id, user_id, permissions</text>
+<text x="1156" y="691" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="400" text-anchor="start" fill="#324861">expires_at</text>
+<rect x="50" y="819" width="376" height="200" rx="14" fill="white" stroke="#cddbe6" stroke-width="1.6"/>
+<rect x="51" y="820" width="374" height="74" rx="13" fill="#e9f8f4" stroke="none" stroke-width="1.6"/>
+<rect x="51" y="876" width="374" height="18" rx="0" fill="#e9f8f4" stroke="none" stroke-width="1.6"/>
+<text x="72" y="852" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#087363">文件所属团队</text>
+<text x="72" y="879" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="600" text-anchor="start" fill="#087363">team_files</text>
+<rect x="72" y="908" width="40" height="25" rx="5" fill="#edf1f6" stroke="none" stroke-width="1.6"/>
+<text x="92" y="926" font-family="Consolas,'Liberation Mono',monospace" font-size="16" font-weight="700" text-anchor="middle" fill="#172c45">PK</text>
+<text x="124" y="927" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="600" text-anchor="start" fill="#172c45">file_id</text>
+<text x="72" y="964" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="400" text-anchor="start" fill="#324861">team_id</text>
+<rect x="592" y="819" width="376" height="200" rx="14" fill="white" stroke="#cddbe6" stroke-width="1.6"/>
+<rect x="593" y="820" width="374" height="74" rx="13" fill="#f4efff" stroke="none" stroke-width="1.6"/>
+<rect x="593" y="876" width="374" height="18" rx="0" fill="#f4efff" stroke="none" stroke-width="1.6"/>
+<text x="614" y="852" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#6745af">文件</text>
+<text x="614" y="879" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="600" text-anchor="start" fill="#6745af">files</text>
+<rect x="614" y="908" width="40" height="25" rx="5" fill="#edf1f6" stroke="none" stroke-width="1.6"/>
+<text x="634" y="926" font-family="Consolas,'Liberation Mono',monospace" font-size="16" font-weight="700" text-anchor="middle" fill="#172c45">PK</text>
+<text x="666" y="927" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="600" text-anchor="start" fill="#172c45">id</text>
+<text x="614" y="964" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="400" text-anchor="start" fill="#324861">owner_id, size, storage_key</text>
+<text x="614" y="995" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="400" text-anchor="start" fill="#324861">deleted_at</text>
+<rect x="1134" y="819" width="376" height="200" rx="14" fill="white" stroke="#cddbe6" stroke-width="1.6"/>
+<rect x="1135" y="820" width="374" height="74" rx="13" fill="#f4efff" stroke="none" stroke-width="1.6"/>
+<rect x="1135" y="876" width="374" height="18" rx="0" fill="#f4efff" stroke="none" stroke-width="1.6"/>
+<text x="1156" y="852" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#6745af">分享链接</text>
+<text x="1156" y="879" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="600" text-anchor="start" fill="#6745af">share_links</text>
+<rect x="1156" y="908" width="40" height="25" rx="5" fill="#edf1f6" stroke="none" stroke-width="1.6"/>
+<text x="1176" y="926" font-family="Consolas,'Liberation Mono',monospace" font-size="16" font-weight="700" text-anchor="middle" fill="#172c45">PK</text>
+<text x="1208" y="927" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="600" text-anchor="start" fill="#172c45">id</text>
+<text x="1156" y="964" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="400" text-anchor="start" fill="#324861">file_id, owner_id, expires_at</text>
+<text x="1156" y="995" font-family="Consolas,'Liberation Mono',monospace" font-size="19" font-weight="400" text-anchor="start" fill="#324861">allow_download</text>
+<path d="M427 311h164" stroke="#526983" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="460" y="299" font-family="Consolas,'Liberation Mono',monospace" font-size="18" font-weight="600" text-anchor="middle" fill="#172c45">1</text>
+<text x="555" y="299" font-family="Consolas,'Liberation Mono',monospace" font-size="18" font-weight="600" text-anchor="middle" fill="#172c45">0..N</text>
+<rect x="430" y="322" width="158" height="30" rx="4" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="509" y="344" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="17" font-weight="500" text-anchor="middle" fill="#526983">绑定</text>
+<path d="M969 311h164" stroke="#526983" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1002" y="299" font-family="Consolas,'Liberation Mono',monospace" font-size="18" font-weight="600" text-anchor="middle" fill="#172c45">0..N</text>
+<text x="1097" y="299" font-family="Consolas,'Liberation Mono',monospace" font-size="18" font-weight="600" text-anchor="middle" fill="#172c45">1</text>
+<rect x="972" y="322" width="158" height="30" rx="4" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="1051" y="344" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="17" font-weight="500" text-anchor="middle" fill="#526983">归属</text>
+<path d="M1207 412V463H780V514" stroke="#526983" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1177" y="439" font-family="Consolas,'Liberation Mono',monospace" font-size="18" font-weight="600" text-anchor="middle" fill="#172c45">1</text>
+<text x="820" y="500" font-family="Consolas,'Liberation Mono',monospace" font-size="18" font-weight="600" text-anchor="middle" fill="#172c45">0..N</text>
+<rect x="910" y="447" width="158" height="30" rx="4" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="989" y="469" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="17" font-weight="500" text-anchor="middle" fill="#526983">加入团队</text>
+<path d="M1322 412v102" stroke="#526983" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1358" y="438" font-family="Consolas,'Liberation Mono',monospace" font-size="18" font-weight="600" text-anchor="middle" fill="#172c45">1</text>
+<text x="1358" y="499" font-family="Consolas,'Liberation Mono',monospace" font-size="18" font-weight="600" text-anchor="middle" fill="#172c45">0..N</text>
+<rect x="1243" y="447" width="158" height="30" rx="4" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="1322" y="469" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="17" font-weight="500" text-anchor="middle" fill="#526983">受让人</text>
+<path d="M427 615h164" stroke="#526983" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="460" y="603" font-family="Consolas,'Liberation Mono',monospace" font-size="18" font-weight="600" text-anchor="middle" fill="#172c45">1</text>
+<text x="555" y="603" font-family="Consolas,'Liberation Mono',monospace" font-size="18" font-weight="600" text-anchor="middle" fill="#172c45">0..N</text>
+<rect x="430" y="626" width="158" height="30" rx="4" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="509" y="648" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="17" font-weight="500" text-anchor="middle" fill="#526983">成员</text>
+<path d="M238 716v102" stroke="#526983" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="274" y="742" font-family="Consolas,'Liberation Mono',monospace" font-size="18" font-weight="600" text-anchor="middle" fill="#172c45">1</text>
+<text x="274" y="803" font-family="Consolas,'Liberation Mono',monospace" font-size="18" font-weight="600" text-anchor="middle" fill="#172c45">0..N</text>
+<rect x="159" y="751" width="158" height="30" rx="4" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="238" y="773" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="17" font-weight="500" text-anchor="middle" fill="#526983">收纳文件</text>
+<path d="M427 919h164" stroke="#526983" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="460" y="907" font-family="Consolas,'Liberation Mono',monospace" font-size="18" font-weight="600" text-anchor="middle" fill="#172c45">0..1</text>
+<text x="555" y="907" font-family="Consolas,'Liberation Mono',monospace" font-size="18" font-weight="600" text-anchor="middle" fill="#172c45">1</text>
+<rect x="430" y="930" width="158" height="30" rx="4" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="509" y="952" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="17" font-weight="500" text-anchor="middle" fill="#526983">关联原件</text>
+<path d="M1322 716V767H889V818" stroke="#526983" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1361" y="743" font-family="Consolas,'Liberation Mono',monospace" font-size="18" font-weight="600" text-anchor="middle" fill="#172c45">0..N</text>
+<text x="919" y="804" font-family="Consolas,'Liberation Mono',monospace" font-size="18" font-weight="600" text-anchor="middle" fill="#172c45">1</text>
+<rect x="1026" y="751" width="158" height="30" rx="4" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="1105" y="773" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="17" font-weight="500" text-anchor="middle" fill="#526983">指定文件</text>
+<path d="M969 919h164" stroke="#526983" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1002" y="907" font-family="Consolas,'Liberation Mono',monospace" font-size="18" font-weight="600" text-anchor="middle" fill="#172c45">1</text>
+<text x="1097" y="907" font-family="Consolas,'Liberation Mono',monospace" font-size="18" font-weight="600" text-anchor="middle" fill="#172c45">0..N</text>
+<rect x="972" y="930" width="158" height="30" rx="4" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="1051" y="952" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="17" font-weight="500" text-anchor="middle" fill="#526983">链接</text>
+<path d="M50 1081h70" stroke="#526983" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="138" y="1088" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#526983">模型声明外键</text>
+<path d="M343 1081h70" stroke="#526983" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 6"/>
+<text x="431" y="1088" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#526983">按业务键关联</text>
+<text x="1510" y="1088" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',Arial,sans-serif" font-size="19" font-weight="400" text-anchor="end" fill="#526983">PK  主键        0..1  至多一条        0..N  可有多条        1..N  至少一条</text>
+</svg>

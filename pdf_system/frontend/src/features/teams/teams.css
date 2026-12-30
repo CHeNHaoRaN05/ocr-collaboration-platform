@@ -1,0 +1,31 @@
+.teams-page {
+  overflow-wrap: anywhere;
+}
+.teams-page .panel {
+  margin-bottom: 18px;
+}
+.teams-page .panel-heading {
+  flex-wrap: wrap;
+}
+.teams-page .team-invite {
+  padding: 14px 20px;
+}
+.teams-page .team-invite + .team-invite {
+  border-top: 1px solid var(--line);
+}
+.teams-page .team-invite .grow {
+  min-width: 0;
+}
+.teams-page #team-selector {
+  width: min(100%, 22rem);
+  text-overflow: ellipsis;
+}
+.teams-page .modal :is(input, select, label) {
+  max-width: 100%;
+}
+.teams-page .file-name-cell {
+  min-width: 12rem;
+}
+.teams-page td .row {
+  min-width: max-content;
+}

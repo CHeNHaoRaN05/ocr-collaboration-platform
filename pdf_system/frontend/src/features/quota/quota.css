@@ -1,0 +1,31 @@
+.management-ui .quota-days {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  align-items: end;
+  gap: 4px;
+  margin: 10px 0 22px;
+}
+.management-ui .quota-days > div {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  color: #505e79;
+  font-size: clamp(10px, 2vw, 13px);
+  font-variant-numeric: tabular-nums;
+}
+.management-ui .quota-days span {
+  width: min(62%, 50px);
+  background: #727bdc;
+  border-radius: 5px 5px 0 0;
+}
+.management-ui .workspace-page .quota-legend,
+.management-ui .workspace-page .quota-summary > span {
+  color: #55617a;
+  font-size: 13px;
+}
+.management-ui .workspace-page .quota-summary {
+  flex-wrap: wrap;
+}
+.management-ui .quota-limit {
+  color: #9b5308;
+}

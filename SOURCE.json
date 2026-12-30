@@ -1,0 +1,7 @@
+{
+  "version": "v3.0.4",
+  "commit": "522bca2e30edc7dba26438c12c1e3eab4357d278",
+  "worktree_dirty": true,
+  "source": "Git commit with local redactions, INSTALL.md and .gitignore",
+  "readme_source": "docs/portfolio/README.md"
+}
