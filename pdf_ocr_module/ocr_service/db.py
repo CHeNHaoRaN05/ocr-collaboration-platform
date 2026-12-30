@@ -11,6 +11,16 @@ def now():
     return datetime.now(timezone.utc).replace(tzinfo=None)
 
 
+def initial_availability(context):
+    """An immediately enqueued job must be eligible in its insertion second."""
+    stamp = now()
+    # MySQL DATETIME(0) can round .500000 and later into the next second.
+    # Only floor the INSERT default. Keep explicit scheduling and retry delays.
+    if context.dialect.name == "mysql":
+        return stamp.replace(microsecond=0)
+    return stamp
+
+
 def uid():
     return uuid4().hex
 
@@ -45,7 +55,7 @@ class Job(Base):
     attempts: Mapped[int] = mapped_column(Integer, default=0)
     lease_token: Mapped[str | None] = mapped_column(String(32), nullable=True)
     lease_until: Mapped[datetime | None] = mapped_column(DateTime, nullable=True)
-    available_at: Mapped[datetime] = mapped_column(DateTime, default=now)
+    available_at: Mapped[datetime] = mapped_column(DateTime, default=initial_availability)
     created_at: Mapped[datetime] = mapped_column(DateTime, default=now)
     finished_at: Mapped[datetime | None] = mapped_column(DateTime, nullable=True)
     __table_args__ = (Index("ix_ocr_queue", "status", "available_at", "lease_until"),)

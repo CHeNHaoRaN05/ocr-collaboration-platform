@@ -14,7 +14,11 @@
 
 - 前端单元测试通过 16 项，TypeScript 检查及 Vite 生产构建成功。
 - Playwright 通过 40 项，其中 26 项使用模拟接口，14 项连接真实 FastAPI。另用独立端口完成注册、上传、分享与撤销、回收站还原、密码及令牌轮换。独立浏览器冒烟测试关闭了识别进程。
-- [OpenAPI](../api-contract.yaml) 核对 85 条路径、102 个操作。部署脚本单测 5 项通过，Compose 配置校验通过。已在 Windows 原生环境运行 API、前端、Redis 和 CPU 工作进程。容器整套启动和远端 Actions 尚未实测。
+- [OpenAPI](../api-contract.yaml) 核对 85 条路径、102 个操作。部署脚本单测 5 项通过，Compose 配置校验通过。已在 Windows 原生环境运行 API、前端、Redis 和 CPU 工作进程。前端与 API 镜像已构建，并完成 Nginx 配置及 API 容器建表、健康检查和未登录访问测试。尚未验证全部容器联启。
+
+## 持续集成
+
+[GitHub Actions 运行记录](https://github.com/CHeNHaoRaN05/ocr-collaboration-platform/actions/workflows/portfolio.yml) 展示各次推送的构建与测试结果。上面的统计是本地基线，在线测试另含 MySQL 新任务在整秒后 800 毫秒插入、同秒领取的回归用例。完整容器识别需单独选择手动工作流。
 
 ## 版本与复现
 

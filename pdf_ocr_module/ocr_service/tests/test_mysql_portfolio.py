@@ -142,6 +142,22 @@ def _team_file(host, team_id, owner, number):
     return file_id
 
 
+def test_mysql_immediate_claim_in_second_half_of_second(host, monkeypatch):
+    from ocr_service import db, queue_limits
+
+    stamp = db.now().replace(microsecond=800000)
+    monkeypatch.setattr(db, "now", lambda: stamp)
+    monkeypatch.setattr(queue_limits, "now", lambda: stamp)
+    file_id = _upload(host.client, host.owner).json()["id"]
+    response = _enqueue(host.client, host.owner, file_id)
+    assert response.status_code == 202, response.text
+    job_id = response.json()["id"]
+    with host.sessions() as session:
+        assert session.get(Job, job_id).available_at == stamp.replace(microsecond=0)
+    lease = claim(host.sessions, host.app.state.ocr_settings)
+    assert lease and lease[0] == job_id
+
+
 def test_mysql_team_race_refund_worker_and_idempotent_close(host):
     team = _team(host)
     members = [host.owner, host.member]
