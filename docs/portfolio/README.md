@@ -10,7 +10,7 @@
 
 ![团队总额、成员专属额度与共享余额](../../docs/portfolio/screenshots/02-pool.png)
 
-[查看文件授权](../../docs/portfolio/screenshots/09-grant.png) · [查看超额提示](../../docs/portfolio/screenshots/06-denied.png) · [核对四条流水](../../docs/portfolio/screenshots/07-ledger.png) · [浏览完整九张截图](../../docs/portfolio/walkthrough.md) · [查看验证记录](../../docs/portfolio/validation.md)
+[查看文件授权](../../docs/portfolio/screenshots/09-grant.png) · [查看超额提示](../../docs/portfolio/screenshots/06-denied.png) · [核对四条流水](../../docs/portfolio/screenshots/07-ledger.png) · [浏览全部 19 张截图](../../docs/portfolio/gallery.md) · [查看协作与计费过程](../../docs/portfolio/walkthrough.md) · [查看验证记录](../../docs/portfolio/validation.md)
 
 ## 用两个账号验证
 
